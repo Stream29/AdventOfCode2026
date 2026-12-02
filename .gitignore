@@ -1,0 +1,19 @@
+# Build & IDE outputs
+/build/
+/out/
+/.kotlin/
+/.amper/
+
+# Advent of Code personal puzzle inputs (do not publish per AoC rules)
+/inputs/*
+!/inputs/.gitkeep
+src/**/input.txt
+
+# Local secrets / session cookies
+.env
+.env.*
+
+# Profiler & OS artifacts
+*.jfr
+.DS_Store
+/.idea/
